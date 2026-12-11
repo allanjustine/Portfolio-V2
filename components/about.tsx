@@ -74,7 +74,7 @@ export default function About() {
           </p>
         </div>
 
-        <div className="flex flex-col md:flex-row gap-10 items-start">
+        <section id="about" className="flex flex-col md:flex-row gap-10 md:items-start items-center">
           <div className="flex flex-col items-center gap-4 md:w-64 flex-shrink-0">
             <div className="custom-border shadow-xl overflow-hidden ring-4 ring-cyan-100">
               <Image
@@ -152,7 +152,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="flex-1">
+          <section className="flex-1" id="about">
             <div className="bg-gradient-to-br from-cyan-50 to-teal-50 rounded-2xl p-6 mb-6 border border-cyan-100">
               <p className="text-cyan-600 font-semibold text-sm mb-1">
                 👋 Nice to meet you!
@@ -193,11 +193,13 @@ export default function About() {
               ))}
             </div>
 
-            <h3 className="text-lg font-bold text-gray-700 mb-5 flex items-center gap-2">
-              <span className="w-6 h-0.5 bg-cyan-500 inline-block" />
-              My Timeline
-              <span className="w-6 h-0.5 bg-cyan-500 inline-block" />
-            </h3>
+            <div className="w-full flex justify-center">
+              <h3 className="text-lg font-bold text-gray-700 mb-5 flex items-center gap-2">
+                <span className="w-6 h-0.5 bg-cyan-500 inline-block" />
+                My Timeline
+                <span className="w-6 h-0.5 bg-cyan-500 inline-block" />
+              </h3>
+            </div>
 
             <ol className="relative border-l-2 border-cyan-200 space-y-8 pl-6">
               {timeline.map((item) => (
@@ -221,8 +223,8 @@ export default function About() {
                 </li>
               ))}
             </ol>
-          </div>
-        </div>
+          </section>
+        </section>
       </div>
     </section>
   );
