@@ -5,7 +5,7 @@ export const useActiveLink = () => {
 
   useEffect(() => {
     const sections = document.querySelectorAll("section");
-
+    
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
